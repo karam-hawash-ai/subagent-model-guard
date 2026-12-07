@@ -1,0 +1,13 @@
+{
+  "name": "subagent-model-guard",
+  "version": "1.0.0",
+  "description": "Claude Code hook: subagents run on cheaper models unless you ask for a premium one.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node --test tests/guard.test.mjs",
+    "install-hook": "node scripts/install.mjs",
+    "uninstall-hook": "node scripts/install.mjs --uninstall"
+  }
+}

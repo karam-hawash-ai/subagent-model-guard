@@ -1,0 +1,7 @@
+{
+  "allowed": ["sonnet", "haiku"],
+  "premium": ["opus", "fable"],
+  "blockFork": true,
+  "stateDays": 14,
+  "howToPick": "Pick by complexity: \"haiku\" for mechanical or lookup work (file search, grep sweeps, listing, fetching and summarising, formatting, simple edits); \"sonnet\" for anything that needs judgement (writing or refactoring code, debugging, research synthesis, scripts and prose, review, planning)."
+}
